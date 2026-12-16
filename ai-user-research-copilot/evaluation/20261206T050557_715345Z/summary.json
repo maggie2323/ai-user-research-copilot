@@ -1,0 +1,109 @@
+{
+  "planned": 40,
+  "executed": 40,
+  "not_run": 0,
+  "pass": 36,
+  "fail": 4,
+  "review": 0,
+  "task_success_rate_provisional": {
+    "numerator": 36,
+    "denominator": 40,
+    "value": 0.9
+  },
+  "routing_accuracy": {
+    "numerator": 39,
+    "denominator": 39,
+    "value": 1.0
+  },
+  "status_accuracy": {
+    "numerator": 40,
+    "denominator": 40,
+    "value": 1.0
+  },
+  "semantic_acceptance_judged_only": {
+    "numerator": 29,
+    "denominator": 31,
+    "value": 0.9355
+  },
+  "groundedness_judged_only": {
+    "numerator": 22,
+    "denominator": 22,
+    "value": 1.0
+  },
+  "hallucination_rate_judged_only": {
+    "numerator": 0,
+    "denominator": 22,
+    "value": 0.0
+  },
+  "citation_precision_macro": {
+    "n": 15,
+    "value": 0.9333
+  },
+  "citation_recall_macro": {
+    "n": 15,
+    "value": 1.0
+  },
+  "retrieval_recall_macro": {
+    "n": 15,
+    "value": 1.0
+  },
+  "no_evidence_task_success": {
+    "numerator": 6,
+    "denominator": 6,
+    "value": 1.0
+  },
+  "average_latency_seconds": {
+    "n": 40,
+    "value": 17.3145
+  },
+  "p50_latency_seconds": 11.538,
+  "p95_latency_seconds": 64.83,
+  "product_usage": {
+    "attempts": 121,
+    "successful_requests": 116,
+    "requests_with_token_usage": 116,
+    "reported_total_tokens": 57228
+  },
+  "judge_usage": {
+    "attempts": 33,
+    "successful_requests": 33,
+    "requests_with_token_usage": 33,
+    "reported_total_tokens": 50799
+  },
+  "by_group": {
+    "agent": {
+      "n": 6,
+      "PASS": 5,
+      "FAIL": 1
+    },
+    "boundary": {
+      "n": 4,
+      "PASS": 3,
+      "FAIL": 1
+    },
+    "feedback_analysis": {
+      "n": 9,
+      "PASS": 9
+    },
+    "id_lookup": {
+      "n": 6,
+      "PASS": 6
+    },
+    "no_evidence": {
+      "n": 5,
+      "PASS": 5
+    },
+    "research": {
+      "n": 10,
+      "PASS": 8,
+      "FAIL": 2
+    }
+  },
+  "judge_scope": "Only route/status matched cases needing semantic evaluation; groundedness only nonempty generated content.",
+  "note": "PASS is provisional; REVIEW counts as not yet passed. Token totals include only reported usage. No actual billing cost calculated.",
+  "stop_reason": null,
+  "approved_file_unchanged": true,
+  "kb_matches_reference_after": true,
+  "run_complete": true,
+  "valid_baseline": true
+}
