@@ -7,7 +7,7 @@
 一款面向产品经理和用户研究员的本地反馈分析工作台。把分散的反馈整理成可核对的主题占比，沿着研究发现回到用户原话，再决定下一步验证什么。
 ## Product Documentation
 
-[Product Requirements Document (PRD)](docs/PRD.md) · [Download PDF](docs/PRD.pdf)
+[Product Requirements Document (PRD)](docs/PRD.md) 
 
 The PRD covers user needs, product scope, functional requirements, AI agent workflows, evaluation criteria, and future iterations.
 
