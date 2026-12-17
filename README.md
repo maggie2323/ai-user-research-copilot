@@ -5,10 +5,16 @@
 [English](README_EN.md) · [产品实览](docs/walkthrough.md) · [设计记录](docs/field-notes.md) · [评估与原始数据](evaluation/README.md) · [本地运行](#本地运行)
 
 一款面向产品经理和用户研究员的本地反馈分析工作台。把分散的反馈整理成可核对的主题占比，沿着研究发现回到用户原话，再决定下一步验证什么。
+## Product Documentation
 
-![反馈总览，包含反馈量、情感分布和可下钻的主题排行](assets/overview.png)
+[Product Requirements Document (PRD)](docs/PRD.md) · [Download PDF](docs/PRD.pdf)
+
+The PRD covers user needs, product scope, functional requirements, AI agent workflows, evaluation criteria, and future iterations.
+
 
 ## 产品实览
+
+![反馈总览，包含反馈量、情感分布和可下钻的主题排行](assets/overview.png)
 
 **退款体验**　演示库里，24 条退款反馈占全部 100 条的 **24%**，占含负面主题的 60 条反馈的 **40%**。这两道问题的分母不同。记录按 ID 去重，24 条退款记录由三种原文重复生成，仅演示统计逻辑。
 
